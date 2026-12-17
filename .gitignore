@@ -1,0 +1,9 @@
+build/
+*.elf
+*.sav
+__pycache__/
+*.mp4
+*.ss[0-9]
+*.sav
+test.gba
+preview/
